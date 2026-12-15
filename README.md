@@ -8,6 +8,10 @@ Data: Porkbun public list prices in USD, fetched Dec 12, 2026 (coupons excluded)
 
 **[https://domain-renewal-traps-2026.vercel.app/](https://domain-renewal-traps-2026.vercel.app/)** — search all 915 TLDs, filter renewal traps, sort by 5-year cost, and run a "how many domains / how many years" renewal-burn calculator.
 
+## Check domain availability + renewal price
+
+**[Domain Availability Checker + Renewal Price & 5-Year Cost on Apify](https://apify.com/wesswipes/domain-availability-renewal-price-checker)** — check whether specific domains are available (live RDAP), with registration, renewal and transfer prices, 1/3/5-year total cost and renewal-trap flags. No API keys; $0.003 per domain checked, failed lookups free.
+
 ## Key findings
 
 - **915** TLDs analyzed; **354** (39%) renew at more than 2× their first-year registration price; **74** of them renew at 10× or more.
